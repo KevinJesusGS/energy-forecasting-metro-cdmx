@@ -1,0 +1,3 @@
+
+ADF Statistic: -1.6779
+p-value: 0.4425
